@@ -1,0 +1,12 @@
+node_modules
+dist
+.git
+*.swp
+*.log
+.env
+.env.*
+!.env.example
+.fire-runs
+.fire-eyes-orca-runs
+.fire-eyes-orca-logs
+models
